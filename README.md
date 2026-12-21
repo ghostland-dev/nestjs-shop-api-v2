@@ -9,7 +9,7 @@ Second version of the e-commerce REST API: authentication, roles and a full orde
 - Auth middleware and DTO validation
 - Prisma data layer
 
-## Tech Stack
+## Tech stack
 
 - NestJS (TypeScript)
 - Prisma ORM
@@ -17,7 +17,7 @@ Second version of the e-commerce REST API: authentication, roles and a full orde
 - Passport / JWT
 - Jest for unit and e2e tests
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/nestjs-shop-api-v2.git
@@ -31,7 +31,8 @@ Run the tests with `npm run test` and `npm run test:e2e`.
 
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
